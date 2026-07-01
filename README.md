@@ -1,3 +1,11 @@
+## Instalación y ejecución
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
 ### Estructura de carpetas (frontend)
 
 ```
